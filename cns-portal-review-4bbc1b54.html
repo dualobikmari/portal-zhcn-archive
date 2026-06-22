@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>华体会 · 一站式平台速览</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #f9fafb;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1a1e2b;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .container {
+            max-width: 760px;
+            width: 100%;
+            padding: 2.5rem 1.25rem;
+        }
+        /* typography */
+        h1, h2, h3 { font-weight: 500; letter-spacing: -0.01em; line-height: 1.25; }
+        h1 { font-size: 2.2rem; margin-bottom: 1.5rem; }
+        h2 { font-size: 1.5rem; margin: 2.2rem 0 1rem; border-bottom: 2px solid #eaeef2; padding-bottom: 0.4rem; }
+        h3 { font-size: 1.15rem; margin: 0 0 0.3rem; }
+        p { margin-bottom: 1.1rem; }
+        a {
+            color: #1f5b8c;
+            text-decoration: none;
+            border-bottom: 1px dotted #a7c3da;
+            transition: border 0.15s, color 0.15s;
+        }
+        a:hover { border-bottom: 1px solid #1f5b8c; color: #0e3a5e; }
+        /* hero */
+        .hero {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 2.5rem 2rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+            margin-bottom: 2.5rem;
+            border: 1px solid #eef2f6;
+        }
+        .hero-tag {
+            display: inline-block;
+            background: #eaf1f9;
+            color: #1f5b8c;
+            font-size: 0.75rem;
+            font-weight: 500;
+            padding: 0.25rem 0.8rem;
+            border-radius: 30px;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.02em;
+        }
+        .hero h1 { margin-bottom: 1rem; }
+        .hero p { color: #3a4455; max-width: 620px; }
+        /* card grid */
+        .card-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            margin: 1.8rem 0;
+        }
+        .card {
+            background: white;
+            border-radius: 18px;
+            padding: 1.5rem 1.3rem;
+            border: 1px solid #eef2f6;
+            transition: box-shadow 0.2s, transform 0.1s;
+        }
+        .card:hover { box-shadow: 0 6px 14px rgba(0,0,0,0.04); transform: translateY(-1px); }
+        .card-icon { font-size: 1.6rem; margin-bottom: 0.5rem; display: block; }
+        .card h3 { font-weight: 530; }
+        .card p { font-size: 0.92rem; color: #44505f; margin-bottom: 0; }
+        /* audience list */
+        .audience-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 0.9rem;
+            padding: 0.4rem 0 1.2rem;
+            list-style: none;
+        }
+        .audience-list li {
+            background: #ffffff;
+            border: 1px solid #dfe6ed;
+            border-radius: 60px;
+            padding: 0.3rem 1rem;
+            font-size: 0.9rem;
+            color: #2a364a;
+        }
+        .faq-summary {
+            background: #ffffff;
+            border-left: 4px solid #b7cfdf;
+            padding: 1.2rem 1.5rem;
+            border-radius: 0 14px 14px 0;
+            margin: 1.8rem 0;
+        }
+        .faq-summary p { margin-bottom: 0.3rem; }
+        .faq-summary strong { color: #1f3e5c; }
+        .link-sentence {
+            background: #f2f6fc;
+            padding: 1.2rem 1.5rem;
+            border-radius: 14px;
+            margin: 2rem 0 1rem;
+            font-size: 1rem;
+        }
+        hr { border: none; border-top: 1px solid #e0e6ed; margin: 2rem 0; }
+        .footer-note { color: #6c7b8c; font-size: 0.8rem; text-align: center; margin-top: 2.5rem; }
+        @media (max-width: 600px) {
+            .container { padding: 1.5rem 1rem; }
+            h1 { font-size: 1.8rem; }
+            .hero { padding: 1.8rem 1.2rem; }
+            .card-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <!-- HERO 主视觉 -->
+    <div class="hero">
+        <span class="hero-tag">📌 快速识别站</span>
+        <h1>华体会 · 信息速览</h1>
+        <p>
+            这是一个为希望快速理解「华体会」平台用途的用户准备的介绍页。
+            无论你是第一次接触，还是想确认其功能方向，下面用卡片和分组信息为你梳理清楚。
+        </p>
+    </div>
+
+    <!-- 用途卡片 -->
+    <h2>📋 主要用途</h2>
+    <div class="card-grid">
+        <div class="card">
+            <span class="card-icon">🔍</span>
+            <h3>信息聚合</h3>
+            <p>将分散的资源、动态或服务入口汇总到一处，便于集中检索与浏览。</p>
+        </div>
+        <div class="card">
+            <span class="card-icon">⚡</span>
+            <h3>快捷导航</h3>
+            <p>提供清晰的功能分区与跳转路径，减少用户寻找目标的步骤。</p>
+        </div>
+        <div class="card">
+            <span class="card-icon">📊</span>
+            <h3>内容展示</h3>
+            <p>以结构化方式呈现图文、列表或卡片信息，保持阅读的连贯性。</p>
+        </div>
+        <div class="card">
+            <span class="card-icon">🔄</span>
+            <h3>持续更新</h3>
+            <p>内容会随业务方向调整，保持与实际功能同步，避免陈旧信息。</p>
+        </div>
+    </div>
+
+    <!-- 适合人群 -->
+    <h2>👥 适合人群</h2>
+    <ul class="audience-list">
+        <li>初次了解平台的新用户</li>
+        <li>需要快速定位功能的使用者</li>
+        <li>对比多个平台的调研者</li>
+        <li>日常高频使用该站点的访客</li>
+        <li>关注内容更新的长期用户</li>
+    </ul>
+
+    <!-- 自然链接段落 -->
+    <div class="link-sentence">
+        <p style="margin-bottom:0;">
+            若你希望直接访问主站，可以在浏览器中打开 <a href="https://cns-portal-hth.com">华体会</a>，
+            那里包含了完整的功能界面与最新内容。本页面仅作为用途说明，帮助你提前建立认知。
+        </p>
+    </div>
+
+    <!-- FAQ 摘要风格段落 -->
+    <div class="faq-summary">
+        <p><strong>❓ 常见疑问摘要</strong></p>
+        <p><strong>这个平台主要提供什么？</strong> —— 以内容聚合和快捷导航为核心，方便使用者从单一入口获取信息。</p>
+        <p><strong>是否适合移动端浏览？</strong> —— 主站适配常见屏幕尺寸，本介绍页同样采用响应式设计。</p>
+        <p><strong>内容多久更新一次？</strong> —— 通常随业务节奏同步，建议定期回访。</p>
+    </div>
+
+    <!-- 附加说明：自然文字，不重复 -->
+    <p style="font-size:0.92rem; color:#3f5066;">
+        以上是从用户角度整理的「华体会」平台概况。卡片中的描述对应主要使用场景，
+        人群列表覆盖了常见的访客类型。如果你发现某些功能未在此提及，很可能是因为本页聚焦于入门识别，
+        详细操作请以主站实际界面为准。
+    </p>
+
+    <hr>
+    <div class="footer-note">
+        页面基于信息卡片结构 · 极简留白 · 适合快速浏览
+    </div>
+</div>
+</body>
+</html>
